@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>سجل الحضور والرواتب — الإدارة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij4KPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyNCIgZmlsbD0iIzIzMjYyQiIvPgo8cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSI5MiIgaGVpZ2h0PSI5MiIgcng9IjEwIiBmaWxsPSIjRjZGM0VDIi8+CjxyZWN0IHg9IjE4IiB5PSIxOCIgd2lkdGg9IjkyIiBoZWlnaHQ9IjI0IiByeD0iMTAiIGZpbGw9IiMxRjU2NzMiLz4KPGNpcmNsZSBjeD0iMzQiIGN5PSIzMCIgcj0iNCIgZmlsbD0iI0UwOEUxRCIvPgo8Y2lyY2xlIGN4PSI0NiIgY3k9IjMwIiByPSI0IiBmaWxsPSIjRTA4RTFEIi8+CjxsaW5lIHgxPSIzMCIgeTE9IjU4IiB4Mj0iOTgiIHkyPSI1OCIgc3Ryb2tlPSIjRDhEMkMyIiBzdHJva2Utd2lkdGg9IjMiLz4KPGxpbmUgeDE9IjMwIiB5MT0iNzQiIHgyPSI5OCIgeTI9Ijc0IiBzdHJva2U9IiNEOEQyQzIiIHN0cm9rZS13aWR0aD0iMyIvPgo8bGluZSB4MT0iMzAiIHkxPSI5MCIgeDI9IjcwIiB5Mj0iOTAiIHN0cm9rZT0iI0Q4RDJDMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjMwIiBjeT0iNTgiIHI9IjUiIGZpbGw9IiM0QzdBNTIiLz4KPGNpcmNsZSBjeD0iMzAiIGN5PSI3NCIgcj0iNSIgZmlsbD0iI0IwNDMyQiIvPgo8Y2lyY2xlIGN4PSIzMCIgY3k9IjkwIiByPSI1IiBmaWxsPSIjRTA4RTFEIi8+Cjwvc3ZnPg==">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij4KPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyNCIgZmlsbD0iIzIzMjYyQiIvPgo8cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSI5MiIgaGVpZ2h0PSI5MiIgcng9IjEwIiBmaWxsPSIjRjZGM0VDIi8+CjxyZWN0IHg9IjE4IiB5PSIxOCIgd2lkdGg9IjkyIiBoZWlnaHQ9IjI0IiByeD0iMTAiIGZpbGw9IiMxRjU2NzMiLz4KPGNpcmNsZSBjeD0iMzQiIGN5PSIzMCIgcj0iNCIgZmlsbD0iI0UwOEUxRCIvPgo8Y2lyY2xlIGN4PSI0NiIgY3k9IjMwIiByPSI0IiBmaWxsPSIjRTA4RTFEIi8+CjxsaW5lIHgxPSIzMCIgeTE9IjU4IiB4Mj0iOTgiIHkyPSI1OCIgc3Ryb2tlPSIjRDhEMkMyIiBzdHJva2Utd2lkdGg9IjMiLz4KPGxpbmUgeDE9IjMwIiB5MT0iNzQiIHgyPSI5OCIgeTI9Ijc0IiBzdHJva2U9IiNEOEQyQzIiIHN0cm9rZS13aWR0aD0iMyIvPgo8bGluZSB4MT0iMzAiIHkxPSI5MCIgeDI9IjcwIiB5Mj0iOTAiIHN0cm9rZT0iI0Q4RDJDMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjMwIiBjeT0iNTgiIHI9IjUiIGZpbGw9IiM0QzdBNTIiLz4KPGNpcmNsZSBjeD0iMzAiIGN5PSI3NCIgcj0iNSIgZmlsbD0iI0IwNDMyQiIvPgo8Y2lyY2xlIGN4PSIzMCIgY3k9IjkwIiByPSI1IiBmaWxsPSIjRTA4RTFEIi8+Cjwvc3ZnPg==">
+<meta name="theme-color" content="#23262B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="سجل الحضور">
+<meta name="mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#23262B; --paper:#F6F3EC; --blue:#1F5673; --amber:#E08E1D; --rust:#B0432B; --moss:#4C7A52; --line:#D8D2C2; }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);font-family:'Tajawal',sans-serif;color:var(--ink);-webkit-tap-highlight-color:transparent;}
+  h1,h2,h3,.disp{font-family:'Cairo',sans-serif;}
+  .mono{font-family:'Roboto Mono',monospace;}
+  .app{max-width:480px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;background:var(--paper);}
+  header.top{background:var(--ink);color:var(--paper);padding:16px 18px 14px;position:sticky;top:0;z-index:20;border-bottom:3px solid var(--amber);}
+  header.top .row{display:flex;justify-content:space-between;align-items:center;}
+  header.top .title{font-size:19px;font-weight:800;letter-spacing:.3px;}
+  header.top .sub{font-size:12px;opacity:.75;margin-top:2px;}
+  .role-badge{font-size:11px;padding:4px 10px;border-radius:20px;background:rgba(224,142,29,.18);color:var(--amber);border:1px solid rgba(224,142,29,.4);font-weight:700;}
+  main{flex:1;padding:16px 14px 90px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px;box-shadow:0 1px 2px rgba(0,0,0,.03);}
+  .section-title{font-size:13px;color:var(--blue);font-weight:700;margin:0 0 10px;display:flex;align-items:center;gap:8px;}
+  .section-title::before{content:'';width:4px;height:14px;background:var(--amber);border-radius:2px;display:inline-block;}
+  label{font-size:12px;color:#555;display:block;margin-bottom:4px;font-weight:500;}
+  input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:14px;font-family:'Tajawal',sans-serif;background:#fdfcfa;color:var(--ink);}
+  input.mono,select.mono{font-family:'Roboto Mono',monospace;}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:var(--amber);}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;}
+  .btn{border:none;border-radius:8px;padding:10px 14px;font-weight:700;font-size:14px;cursor:pointer;font-family:'Tajawal',sans-serif;}
+  .btn:active{opacity:.75;}
+  .btn-amber{background:var(--amber);color:#fff;}
+  .btn-blue{background:var(--blue);color:#fff;}
+  .btn-ghost{background:transparent;color:var(--blue);border:1px solid var(--blue);}
+  .btn-rust{background:var(--rust);color:#fff;}
+  .btn-wa{background:#25D366;color:#fff;}
+  .btn-block{width:100%;}
+  .btn-sm{padding:6px 10px;font-size:12px;}
+  .ledger-row{display:flex;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px dashed var(--line);}
+  .ledger-row:last-child{border-bottom:none;}
+  .stamp{width:11px;height:11px;border-radius:50%;flex:none;}
+  .stamp.present{background:var(--moss);}
+  .stamp.absent{background:var(--rust);}
+  .stamp.ot{box-shadow:0 0 0 2px rgba(224,142,29,.5);}
+  .name{font-weight:700;font-size:14px;}
+  .meta{font-size:11px;color:#888;}
+  .amount{font-family:'Roboto Mono',monospace;font-weight:700;font-size:14px;}
+  .amount.neg{color:var(--rust);}
+  .amount.pos{color:var(--moss);}
+  nav.bottom{position:fixed;bottom:0;left:0;right:0;max-width:480px;margin:0 auto;background:var(--ink);border-top:3px solid var(--amber);display:flex;z-index:30;}
+  nav.bottom button{flex:1;background:none;border:none;color:#ccc;padding:10px 4px 8px;font-family:'Tajawal',sans-serif;font-size:11px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;}
+  nav.bottom button .ic{font-size:18px;}
+  nav.bottom button.active{color:var(--amber);}
+  .empty{text-align:center;color:#999;font-size:13px;padding:30px 10px;}
+  .field-row{display:flex;gap:8px;align-items:center;margin-bottom:8px;}
+  .toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 18px;border-radius:20px;font-size:13px;z-index:60;opacity:0;transition:opacity .25s;pointer-events:none;}
+  .toast.show{opacity:1;}
+  .total-row{display:flex;justify-content:space-between;padding:8px 0;font-size:13px;}
+  .total-row.grand{border-top:2px solid var(--ink);margin-top:6px;padding-top:10px;font-weight:800;font-size:15px;}
+  .loading{text-align:center;padding:40px;color:#999;font-size:13px;}
+  .icon-btn{background:none;border:none;color:var(--blue);font-size:18px;cursor:pointer;padding:4px;}
+</style>
+</head>
+<body>
+<div id="root" class="app"><div class="loading">جارِ التحميل…</div></div>
+<div id="toast" class="toast"></div>
+
+<script>
+// --- تعديل الحفظ ليستخدم التخزين المحلي للمتصفح (localStorage) ---
+let state = {
+  tab: 'attendance',
+  employees: [],
+  attendance: [],
+  transactions: [],
+  settings: { standardHours: 8, otMultiplier: 1.5, workingDaysPerMonth: 26 },
+  date: todayStr(),
+  month: monthStr(),
+  loaded: false,
+  editingEmpId: null,
+  editingTxId: null,
+};
+
+function todayStr(){ const d=new Date(); return d.toISOString().slice(0,10); }
+function monthStr(){ return todayStr().slice(0,7); }
+function uid(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,7); }
+function utf8_b64(str){ return btoa(unescape(encodeURIComponent(str))); }
+function b64_utf8(str){ return decodeURIComponent(escape(atob(str))); }
+
+function toast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),1800);
+}
+
+// تعديل دوال الحفظ والاسترجاع هنا
+async function safeGet(key){
+  try{
+    const val = localStorage.getItem('admin_' + key);
+    return val ? JSON.parse(val) : null;
+  } catch(e){ return null; }
+}
+
+async function safeSet(key, value){
+  try{
+    localStorage.setItem('admin_' + key, JSON.stringify(value));
+    return true;
+  } catch(e){
+    toast('تعذر الحفظ، قد تكون مساحة التخزين ممتلئة');
+    return false;
+  }
+}
+// -----------------------------------------------------------------
+
+async function loadAll(){
+  const [employees, attendance, transactions, settings] = await Promise.all([
+    safeGet('employees'), safeGet('attendance'), safeGet('transactions'), safeGet('settings'),
+  ]);
+  state.employees = employees || [];
+  state.attendance = attendance || [];
+  state.transactions = transactions || [];
+  state.settings = settings || { standardHours: 8, otMultiplier: 1.5, workingDaysPerMonth: 26 };
+  state.loaded = true;
+  render();
+}
+
+function hoursBetween(inT, outT){
+  if(!inT || !outT) return 0;
+  const [ih,im]=inT.split(':').map(Number);
+  const [oh,om]=outT.split(':').map(Number);
+  let mins = (oh*60+om) - (ih*60+im);
+  if(mins < 0) mins += 24*60;
+  return mins/60;
+}
+function empRecordsForMonth(empId, month){ return state.attendance.filter(a => a.employeeId===empId && a.date.startsWith(month)); }
+function empTxForMonth(empId, month){ return state.transactions.filter(t => t.employeeId===empId && t.date.startsWith(month)); }
+
+function dailyEquivalent(emp){
+  if(emp.wageType==='daily') return Number(emp.wageValue);
+  if(emp.wageType==='monthly') return Number(emp.wageValue)/state.settings.workingDaysPerMonth;
+  return Number(emp.wageValue)*state.settings.standardHours;
+}
+function hourlyEquivalent(emp){
+  if(emp.wageType==='hourly') return Number(emp.wageValue);
+  return dailyEquivalent(emp)/state.settings.standardHours;
+}
+
+function summarizeEmployee(emp, month){
+  const recs = empRecordsForMonth(emp.id, month);
+  const std = state.settings.standardHours;
+  let presentDays=0, absentDays=0, totalHours=0, regularHours=0, overtimeHours=0;
+  recs.forEach(r=>{
+    if(r.absent){ absentDays++; return; }
+    presentDays++;
+    const h = hoursBetween(r.checkIn, r.checkOut) + (Number(r.manualOt)||0);
+    totalHours += h;
+    regularHours += Math.min(h, std);
+    overtimeHours += Math.max(0, h-std);
+  });
+  let basePay;
+  if(emp.wageType==='hourly') basePay = regularHours*Number(emp.wageValue);
+  else if(emp.wageType==='monthly') basePay = presentDays*(Number(emp.wageValue)/state.settings.workingDaysPerMonth);
+  else basePay = presentDays*Number(emp.wageValue);
+  const otPay = overtimeHours * hourlyEquivalent(emp) * state.settings.otMultiplier;
+  const txs = empTxForMonth(emp.id, month);
+  const advances = txs.filter(t=>t.type==='advance').reduce((s,t)=>s+Number(t.amount),0);
+  const deductions = txs.filter(t=>t.type==='deduction').reduce((s,t)=>s+Number(t.amount),0);
+  const bonus = txs.filter(t=>t.type==='bonus').reduce((s,t)=>s+Number(t.amount),0);
+  const net = basePay + otPay + bonus - deductions - advances;
+  return { presentDays, absentDays, totalHours, regularHours, overtimeHours, basePay, otPay, advances, deductions, bonus, net };
+}
+
+async function importPayload(payload){
+  if(!payload || !payload.records) throw new Error('bad payload');
+  let addedEmp = false;
+  payload.records.forEach(rec=>{
+    let emp = null;
+    if(rec.employeeId) emp = state.employees.find(e=>e.id===rec.employeeId);
+    if(!emp && rec.name){
+      const nm = rec.name.trim();
+      emp = state.employees.find(e=>e.name.trim().toLowerCase()===nm.toLowerCase());
+      if(!emp){
+        emp = { id: uid(), name: nm, profession:'', wageType:'daily', wageValue:0 };
+        state.employees.push(emp);
+        addedEmp = true;
+      }
+    }
+    if(!emp) return;
+    const idx = state.attendance.findIndex(a=>a.employeeId===emp.id && a.date===payload.date);
+    const arec = { employeeId: emp.id, date: payload.date, absent: !!rec.absent, checkIn: rec.checkIn||'', checkOut: rec.checkOut||'', manualOt: rec.manualOt||'' };
+    if(idx>=0) state.attendance[idx]=arec; else state.attendance.push(arec);
+  });
+  if(addedEmp) await safeSet('employees', state.employees);
+  await safeSet('attendance', state.attendance);
+}
+
+function render(){
+  const root = document.getElementById('root');
+  if(!state.loaded){ root.innerHTML = '<div class="loading">جارِ التحميل…</div>'; return; }
+  root.innerHTML = `${headerTemplate()}<main>${tabTemplate()}</main>${navTemplate()}`;
+  attachGlobalEvents();
+}
+
+function headerTemplate(){
+  return `<header class="top"><div class="row">
+    <div>
+      <div class="title disp">سجل الحضور والرواتب</div>
+      <div class="sub">${new Date().toLocaleDateString('ar-EG',{weekday:'long',year:'numeric',month:'long',day:'numeric'})}</div>
+    </div>
+    <span class="role-badge">جهاز الإدارة</span>
+  </div></header>`;
+}
+
+function navTemplate(){
+  const tabs = [['attendance','◷','الحضور'],['employees','☰','الموظفون'],['finance','﷼','السلف والخصومات'],['summary','▤','الملخص']];
+  return `<nav class="bottom">${tabs.map(([id,ic,label])=>`
+    <button data-tab="${id}" class="${state.tab===id?'active':''}"><span class="ic">${ic}</span><span>${label}</span></button>`).join('')}</nav>`;
+}
+
+function tabTemplate(){
+  if(state.tab==='attendance') return attendanceTemplate();
+  if(state.tab==='employees') return employeesTemplate();
+  if(state.tab==='finance') return financeTemplate();
+  if(state.tab==='summary') return summaryTemplate();
+  return '';
+}
+
+function attendanceTemplate(){
+  const receiveBox = `
+  <div class="card">
+    <div class="section-title">📥 استلام كشف من جهاز التسجيل</div>
+    <label>الصق رسالة واتساب كاملة هنا</label>
+    <textarea id="import-text" rows="3" class="mono" style="font-size:12px;"></textarea>
+    <button class="btn btn-blue btn-block" id="import-btn" style="margin-top:8px;">استيراد الكشف</button>
+  </div>`;
+
+  if(state.employees.length===0){
+    return `${receiveBox}<div class="card"><div class="empty">لا يوجد موظفون بعد. أضف موظفاً من تبويب "الموظفون"، أو استقبل أول كشف أعلاه.</div></div>`;
+  }
+  const rows = state.employees.map(emp=>{
+    const rec = state.attendance.find(a=>a.employeeId===emp.id && a.date===state.date) || {};
+    const h = rec.absent ? 0 : hoursBetween(rec.checkIn, rec.checkOut) + (Number(rec.manualOt)||0);
+    const ot = Math.max(0, h - state.settings.standardHours);
+    return `
+    <div class="card" data-emp="${emp.id}">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="stamp ${rec.absent?'absent':'present'} ${ot>0?'ot':''}"></span>
+          <span class="name">${emp.name}${emp.profession?' — '+emp.profession:''}</span>
+        </div>
+        <label style="display:flex;align-items:center;gap:5px;font-size:12px;margin:0;">
+          <input type="checkbox" class="absent-chk" ${rec.absent?'checked':''} style="width:auto;">غياب
+        </label>
+      </div>
+      <div class="grid3 att-inputs" style="${rec.absent?'display:none;':''}">
+        <div><label>حضور</label><input type="time" class="mono in-time" value="${rec.checkIn||''}"></div>
+        <div><label>انصراف</label><input type="time" class="mono out-time" value="${rec.checkOut||''}"></div>
+        <div><label>إضافي يدوي (ساعة)</label><input type="number" step="0.5" min="0" class="mono manual-ot" value="${rec.manualOt||''}" placeholder="0"></div>
+      </div>
+      <div class="meta" style="margin-top:6px;">${rec.absent?'مسجَّل غياب':'ساعات العمل: '+h.toFixed(1)+' — إضافي: '+ot.toFixed(1)}</div>
+    </div>`;
+  }).join('');
+
+  return `${receiveBox}
+  <div class="card"><label>التاريخ</label><input type="date" id="att-date" class="mono" value="${state.date}"></div>
+  ${rows}
+  <button class="btn btn-amber btn-block" id="save-attendance">حفظ حضور اليوم</button>`;
+}
+
+function employeesTemplate(){
+  const exportBtn = state.employees.length ? `
+  <button class="btn btn-wa btn-block" id="export-roster" style="margin-bottom:12px;">📋 إرسال قائمة الموظفين لجهاز التسجيل (واتساب)</button>` : '';
+
+  const list = state.employees.length ? state.employees.map(emp=>`
+    <div class="ledger-row">
+      <div style="flex:1;">
+        <div class="name">${emp.name}${emp.profession?' <span class="meta">— '+emp.profession+'</span>':''}</div>
+        <div class="meta">${emp.wageType==='daily'?'أجر يومي':emp.wageType==='monthly'?'راتب شهري':'أجر بالساعة'}: <span class="mono">${emp.wageValue}</span> د.إ</div>
+      </div>
+      <button class="btn btn-ghost btn-sm edit-emp" data-id="${emp.id}">تعديل</button>
+      <button class="btn btn-rust btn-sm del-emp" data-id="${emp.id}">حذف</button>
+    </div>`).join('') : `<div class="empty">لا يوجد موظفون بعد</div>`;
+
+  const editing = state.employees.find(e=>e.id===state.editingEmpId);
+  const addForm = `
+  <div class="card">
+    <div class="section-title">${editing?'تعديل بيانات الموظف: '+editing.name:'إضافة موظف'}</div>
+    <div class="field-row"><input type="text" id="new-emp-name" placeholder="اسم الموظف" value="${editing?editing.name:''}"></div>
+    <div class="field-row"><input type="text" id="new-emp-profession" placeholder="المهنة (مثال: نجار، حداد، عامل)" value="${editing?(editing.profession||''):''}"></div>
+    <div class="grid2">
+      <select id="new-emp-wtype">
+        <option value="daily" ${editing&&editing.wageType==='daily'?'selected':''}>أجر يومي</option>
+        <option value="hourly" ${editing&&editing.wageType==='hourly'?'selected':''}>أجر بالساعة</option>
+        <option value="monthly" ${editing&&editing.wageType==='monthly'?'selected':''}>راتب شهري (ثابت)</option>
+      </select>
+      <input type="number" id="new-emp-wvalue" class="mono" placeholder="القيمة (د.إ)" value="${editing?editing.wageValue:''}">
+    </div>
+    <button class="btn btn-blue btn-block" style="margin-top:10px;" id="add-emp">${editing?'حفظ التعديل':'إضافة الموظف'}</button>
+    ${editing?'<button class="btn btn-ghost btn-block" style="margin-top:8px;" id="cancel-emp-edit">إلغاء التعديل</button>':''}
+  </div>`;
+
+  const settingsForm = `
+  <div class="card">
+    <div class="section-title">إعدادات عامة</div>
+    <div class="grid3">
+      <div><label>ساعات العمل/يوم</label><input type="number" id="std-hours" class="mono" value="${state.settings.standardHours}"></div>
+      <div><label>معامل الإضافي</label><input type="number" step="0.1" id="ot-mult" class="mono" value="${state.settings.otMultiplier}"></div>
+      <div><label>أيام الشهر (للراتب الشهري)</label><input type="number" id="wd-month" class="mono" value="${state.settings.workingDaysPerMonth}"></div>
+    </div>
+    <button class="btn btn-ghost btn-block" style="margin-top:10px;" id="save-settings">حفظ الإعدادات</button>
+  </div>`;
+
+  return `${exportBtn}${addForm}<div class="card"><div class="section-title">قائمة الموظفين</div>${list}</div>${settingsForm}`;
+}
+
+function financeTemplate(){
+  if(state.employees.length===0) return `<div class="card"><div class="empty">أضف موظفين أولاً</div></div>`;
+  const txs = [...state.transactions].sort((a,b)=>b.date.localeCompare(a.date));
+  const rows = txs.length ? txs.map(t=>{
+    const emp = state.employees.find(e=>e.id===t.employeeId);
+    const label = t.type==='advance'?'سلفة':t.type==='deduction'?'خصم':'إضافي/مكافأة';
+    return `<div class="ledger-row">
+      <div style="flex:1;">
+        <div class="name">${emp?emp.name:'—'} <span class="meta">— ${label}</span></div>
+        <div class="meta">${t.date}${t.note?' — '+t.note:''}</div>
+      </div>
+      <div class="amount neg">${t.amount}</div>
+      <button class="icon-btn edit-tx" data-id="${t.id}" style="color:var(--blue);">✎</button>
+      <button class="icon-btn del-tx" data-id="${t.id}" style="color:var(--rust);">✕</button>
+    </div>`;
+  }).join('') : `<div class="empty">لا توجد سلف أو خصومات مسجلة</div>`;
+
+  const editing = state.transactions.find(t=>t.id===state.editingTxId);
+  return `
+  <div class="card">
+    <div class="section-title">${editing?'تعديل الحركة':'تسجيل حركة جديدة'}</div>
+    <div class="field-row"><select id="tx-emp">${state.employees.map(e=>`<option value="${e.id}" ${editing&&editing.employeeId===e.id?'selected':''}>${e.name}</option>`).join('')}</select></div>
+    <div class="grid3">
+      <select id="tx-type">
+        <option value="advance" ${editing&&editing.type==='advance'?'selected':''}>سلفة</option>
+        <option value="deduction" ${editing&&editing.type==='deduction'?'selected':''}>خصم</option>
+        <option value="bonus" ${editing&&editing.type==='bonus'?'selected':''}>إضافي/مكافأة</option>
+      </select>
+      <input type="number" id="tx-amount" class="mono" placeholder="المبلغ" value="${editing?editing.amount:''}">
+      <input type="date" id="tx-date" class="mono" value="${editing?editing.date:todayStr()}">
+    </div>
+    <input type="text" id="tx-note" placeholder="ملاحظة (اختياري)" style="margin-top:8px;" value="${editing?(editing.note||''):''}">
+    <button class="btn btn-amber btn-block" style="margin-top:10px;" id="add-tx">${editing?'حفظ التعديل':'تسجيل'}</button>
+    ${editing?'<button class="btn btn-ghost btn-block" style="margin-top:8px;" id="cancel-tx-edit">إلغاء التعديل</button>':''}
+  </div>
+  <div class="card"><div class="section-title">السجل</div>${rows}</div>`;
+}
+
+function summaryTemplate(){
+  if(state.employees.length===0) return `<div class="card"><div class="empty">أضف موظفين أولاً</div></div>`;
+  let grandNet=0;
+  const cards = state.employees.map(emp=>{
+    const s = summarizeEmployee(emp, state.month);
+    grandNet += s.net;
+    return `
+    <div class="card">
+      <div class="section-title">${emp.name}${emp.profession?' — '+emp.profession:''}</div>
+      <div class="total-row"><span>أيام حضور</span><span class="mono">${s.presentDays}</span></div>
+      <div class="total-row"><span>أيام غياب</span><span class="mono">${s.absentDays}</span></div>
+      <div class="total-row"><span>إجمالي الساعات</span><span class="mono">${s.totalHours.toFixed(1)}</span></div>
+      <div class="total-row"><span>ساعات إضافية</span><span class="mono">${s.overtimeHours.toFixed(1)}</span></div>
+      <div class="total-row"><span>الأجر الأساسي</span><span class="mono">${s.basePay.toFixed(0)}</span></div>
+      <div class="total-row"><span>أجر الإضافي</span><span class="mono">${s.otPay.toFixed(0)}</span></div>
+      <div class="total-row"><span>مكافآت</span><span class="amount pos mono">+${s.bonus.toFixed(0)}</span></div>
+      <div class="total-row"><span>سلف</span><span class="amount neg mono">-${s.advances.toFixed(0)}</span></div>
+      <div class="total-row"><span>خصومات</span><span class="amount neg mono">-${s.deductions.toFixed(0)}</span></div>
+      <div class="total-row grand"><span>الصافي</span><span class="mono">${s.net.toFixed(0)} د.إ</span></div>
+    </div>`;
+  }).join('');
+
+  return `
+  <div class="card"><label>الشهر</label><input type="month" id="sum-month" class="mono" value="${state.month}"></div>
+  ${cards}
+  <div class="card"><div class="total-row grand"><span>إجمالي صافي الرواتب</span><span class="mono">${grandNet.toFixed(0)} د.إ</span></div></div>`;
+}
+
+function attachGlobalEvents(){
+  document.querySelectorAll('nav.bottom button').forEach(btn=>{ btn.onclick = ()=>{ state.tab = btn.dataset.tab; render(); }; });
+  if(state.tab==='attendance') attachAttendanceEvents();
+  if(state.tab==='employees') attachEmployeesEvents();
+  if(state.tab==='finance') attachFinanceEvents();
+  if(state.tab==='summary') attachSummaryEvents();
+}
+
+function attachAttendanceEvents(){
+  const importBtn = document.getElementById('import-btn');
+  if(importBtn) importBtn.onclick = async ()=>{
+    const raw = document.getElementById('import-text').value;
+    const matches = raw.match(/[A-Za-z0-9+/=]{30,}/g);
+    if(!matches || !matches.length){ toast('لم يتم العثور على كود صالح داخل النص'); return; }
+    const code = matches[matches.length-1];
+    try{
+      const payload = JSON.parse(b64_utf8(code));
+      await importPayload(payload);
+      toast('تم استيراد كشف يوم '+payload.date+' بنجاح');
+      render();
+    }catch(e){ toast('تعذر قراءة الكود، تأكد من نسخ الرسالة كاملة'); }
+  };
+
+  const dateInput = document.getElementById('att-date');
+  if(dateInput) dateInput.onchange = ()=>{ state.date = dateInput.value; render(); };
+
+  document.querySelectorAll('.absent-chk').forEach(chk=>{
+    chk.onchange = ()=>{ const card = chk.closest('.card'); card.querySelector('.att-inputs').style.display = chk.checked ? 'none' : 'grid'; };
+  });
+
+  const saveBtn = document.getElementById('save-attendance');
+  if(saveBtn) saveBtn.onclick = async ()=>{
+    document.querySelectorAll('[data-emp]').forEach(card=>{
+      const empId = card.dataset.emp;
+      const absent = card.querySelector('.absent-chk').checked;
+      const checkIn = card.querySelector('.in-time').value;
+      const checkOut = card.querySelector('.out-time').value;
+      const manualOt = card.querySelector('.manual-ot').value;
+      const idx = state.attendance.findIndex(a=>a.employeeId===empId && a.date===state.date);
+      const rec = { employeeId: empId, date: state.date, absent, checkIn, checkOut, manualOt };
+      if(idx>=0) state.attendance[idx]=rec; else state.attendance.push(rec);
+    });
+    const ok = await safeSet('attendance', state.attendance);
+    if(ok) toast('تم حفظ حضور اليوم');
+    render();
+  };
+}
+
+function attachEmployeesEvents(){
+  const addBtn = document.getElementById('add-emp');
+  if(addBtn) addBtn.onclick = async ()=>{
+    const name = document.getElementById('new-emp-name').value.trim();
+    const profession = document.getElementById('new-emp-profession').value.trim();
+    const wtype = document.getElementById('new-emp-wtype').value;
+    const wvalue = document.getElementById('new-emp-wvalue').value;
+    if(!name || !wvalue){ toast('أدخل الاسم والقيمة'); return; }
+    if(state.editingEmpId){
+      const emp = state.employees.find(e=>e.id===state.editingEmpId);
+      emp.name = name; emp.profession = profession; emp.wageType = wtype; emp.wageValue = wvalue;
+      state.editingEmpId = null;
+      const ok = await safeSet('employees', state.employees);
+      if(ok) toast('تم حفظ التعديل');
+    } else {
+      state.employees.push({ id: uid(), name, profession, wageType: wtype, wageValue: wvalue });
+      const ok = await safeSet('employees', state.employees);
+      if(ok) toast('تمت إضافة الموظف');
+    }
+    render();
+  };
+  document.querySelectorAll('.edit-emp').forEach(btn=>{
+    btn.onclick = ()=>{ state.editingEmpId = btn.dataset.id; render(); window.scrollTo(0,document.body.scrollHeight); };
+  });
+  const cancelEdit = document.getElementById('cancel-emp-edit');
+  if(cancelEdit) cancelEdit.onclick = ()=>{ state.editingEmpId = null; render(); };
+  document.querySelectorAll('.del-emp').forEach(btn=>{
+    btn.onclick = async ()=>{
+      state.employees = state.employees.filter(e=>e.id!==btn.dataset.id);
+      if(state.editingEmpId===btn.dataset.id) state.editingEmpId = null;
+      await safeSet('employees', state.employees);
+      toast('تم حذف الموظف');
+      render();
+    };
+  });
+  const saveSettings = document.getElementById('save-settings');
+  if(saveSettings) saveSettings.onclick = async ()=>{
+    state.settings.standardHours = Number(document.getElementById('std-hours').value)||8;
+    state.settings.otMultiplier = Number(document.getElementById('ot-mult').value)||1.5;
+    state.settings.workingDaysPerMonth = Number(document.getElementById('wd-month').value)||26;
+    await safeSet('settings', state.settings);
+    toast('تم حفظ الإعدادات');
+  };
+  const exportBtn = document.getElementById('export-roster');
+  if(exportBtn) exportBtn.onclick = ()=>{
+    const payload = { employees: state.employees.map(e=>({id:e.id, name:e.name})) };
+    const code = utf8_b64(JSON.stringify(payload));
+    const lines = state.employees.map(e=>`- ${e.name}`);
+    const message = `قائمة الموظفين المحدّثة:\n${lines.join('\n')}\n\nكود الاستيراد (لا تحذفه):\n${code}`;
+    const waLink = 'https://wa.me/?text=' + encodeURIComponent(message);
+    const a = document.createElement('a'); a.href=waLink; a.target='_blank'; a.rel='noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+  };
+}
+
+function attachFinanceEvents(){
+  const addTx = document.getElementById('add-tx');
+  if(addTx) addTx.onclick = async ()=>{
+    const employeeId = document.getElementById('tx-emp').value;
+    const type = document.getElementById('tx-type').value;
+    const amount = document.getElementById('tx-amount').value;
+    const date = document.getElementById('tx-date').value;
+    const note = document.getElementById('tx-note').value;
+    if(!amount){ toast('أدخل المبلغ'); return; }
+    if(state.editingTxId){
+      const tx = state.transactions.find(t=>t.id===state.editingTxId);
+      tx.employeeId=employeeId; tx.type=type; tx.amount=amount; tx.date=date; tx.note=note;
+      state.editingTxId = null;
+      const ok = await safeSet('transactions', state.transactions);
+      if(ok) toast('تم حفظ التعديل');
+    } else {
+      state.transactions.push({ id: uid(), employeeId, type, amount, date, note });
+      const ok = await safeSet('transactions', state.transactions);
+      if(ok) toast('تم التسجيل');
+    }
+    render();
+  };
+  document.querySelectorAll('.edit-tx').forEach(btn=>{
+    btn.onclick = ()=>{ state.editingTxId = btn.dataset.id; render(); };
+  });
+  const cancelTx = document.getElementById('cancel-tx-edit');
+  if(cancelTx) cancelTx.onclick = ()=>{ state.editingTxId = null; render(); };
+  document.querySelectorAll('.del-tx').forEach(btn=>{
+    btn.onclick = async ()=>{
+      state.transactions = state.transactions.filter(t=>t.id!==btn.dataset.id);
+      if(state.editingTxId===btn.dataset.id) state.editingTxId = null;
+      await safeSet('transactions', state.transactions);
+      render();
+    };
+  });
+}
+
+function attachSummaryEvents(){
+  const monthInput = document.getElementById('sum-month');
+  if(monthInput) monthInput.onchange = ()=>{ state.month = monthInput.value; render(); };
+}
+
+loadAll();
+</script>
+</body>
+</html>
